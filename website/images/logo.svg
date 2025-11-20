@@ -1,0 +1,51 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Circle (Maroon) -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#8B1538" stroke-width="3"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#8B1538" stroke-width="1.5"/>
+  
+  <!-- Top Text Arc -->
+  <path id="topArc" d="M 30,100 A 70,70 0 0,1 170,100" fill="none"/>
+  <text font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">
+      शिवांजली शैक्षणिक व सामाजिक सेवा समिती संस्था
+    </textPath>
+  </text>
+  
+  <!-- Shield Background -->
+  <path d="M 50 50 L 100 35 L 150 50 L 150 110 Q 150 130 100 155 Q 50 130 50 110 Z" 
+        fill="#f8f9fb" stroke="#1e3a8a" stroke-width="3"/>
+  
+  <!-- Cross dividing shield into 4 quadrants -->
+  <line x1="50" y1="95" x2="150" y2="95" stroke="#1e3a8a" stroke-width="2.5"/>
+  <line x1="100" y1="50" x2="100" y2="155" stroke="#1e3a8a" stroke-width="2.5"/>
+  
+  <!-- Top Left Quadrant: Oil Lamp/Diya Symbol -->
+  <ellipse cx="75" cy="70" rx="8" ry="5" fill="#8B1538"/>
+  <rect x="73" y="62" width="4" height="8" fill="#8B1538" rx="1"/>
+  <path d="M 75 58 L 72 62 L 78 62 Z" fill="#F4A460"/>
+  <ellipse cx="75" cy="75" rx="10" ry="4" fill="#8B1538" opacity="0.3"/>
+  
+  <!-- Top Right Quadrant: Flame Symbol -->
+  <path d="M 125 65 Q 128 72 125 80 Q 122 72 125 65 M 125 68 Q 127 73 125 78" 
+        fill="#8B1538" stroke="#8B1538" stroke-width="1"/>
+  <path d="M 125 65 Q 128 70 125 75" fill="#F4A460" opacity="0.7"/>
+  
+  <!-- Bottom Left Quadrant: Caduceus (Medical Symbol) -->
+  <line x1="75" y1="105" x2="75" y2="130" stroke="#8B1538" stroke-width="2.5"/>
+  <circle cx="75" cy="105" r="4" fill="none" stroke="#8B1538" stroke-width="2"/>
+  <path d="M 70 110 Q 75 115 80 110" fill="none" stroke="#8B1538" stroke-width="1.5"/>
+  <path d="M 70 120 Q 75 125 80 120" fill="none" stroke="#8B1538" stroke-width="1.5"/>
+  <path d="M 72 108 L 72 112 L 68 110 Z" fill="#8B1538"/>
+  <path d="M 78 108 L 78 112 L 82 110 Z" fill="#8B1538"/>
+  
+  <!-- Bottom Right Quadrant: Microscope Symbol -->
+  <ellipse cx="125" cy="110" rx="6" ry="4" fill="none" stroke="#8B1538" stroke-width="2"/>
+  <line x1="125" y1="114" x2="125" y2="128" stroke="#8B1538" stroke-width="2.5"/>
+  <rect x="120" y="128" width="10" height="3" fill="#8B1538" rx="1"/>
+  <circle cx="125" cy="107" r="3" fill="#8B1538"/>
+  <line x1="120" y1="118" x2="130" y2="118" stroke="#8B1538" stroke-width="1.5"/>
+  
+  <!-- Bottom Text -->
+  <text x="100" y="185" font-family="Arial, sans-serif" font-size="16" font-weight="bold" 
+        fill="#8B1538" text-anchor="middle">स्थापना : २०१८</text>
+</svg>

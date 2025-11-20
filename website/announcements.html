@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements & News - Sai Care Group of Institute</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.svg" alt="Sai Care Group Logo" class="logo-image">
+                    <div>
+                        <h1>Sai Care Group of Institute</h1>
+                        <p class="logo-subtitle">शिवांजली शैक्षणिक व सामाजिक सेवा समिती संस्था</p>
+                    </div>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="courses.html">Courses</a>
+                <a href="facilities.html">Facilities</a>
+                <a href="announcements.html" class="active">Announcements</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>📢 Announcements & News</h1>
+                <p>Stay Informed with Latest Updates</p>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="section" style="padding-top: 2rem; padding-bottom: 1rem;">
+            <div class="container">
+                <div class="announcements-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="Admissions">Admissions</button>
+                    <button class="filter-btn" data-filter="Important">Important</button>
+                    <button class="filter-btn" data-filter="News">News</button>
+                    <button class="filter-btn" data-filter="Events">Events</button>
+                    <button class="filter-btn" data-filter="Scholarships">Scholarships</button>
+                    <button class="filter-btn" data-filter="Exams">Exams</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- All Announcements -->
+        <section class="section" style="padding-top: 1rem;">
+            <div class="container">
+                <div id="announcement-cards" class="announcements-grid">
+                    <!-- All announcement cards will be loaded here by JavaScript -->
+                    <div class="loading-spinner">Loading announcements...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sai Care Group of Institute</h3>
+                    <p>Excellence in Healthcare Education</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: 0253-2629555</p>
+                    <p>Mobile: 9370724488</p>
+                    <p>Nashik, Maharashtra</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sai Care Group of Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/announcements.js"></script>
+    <script>
+        // Filter functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    const filter = btn.dataset.filter;
+                    const cards = document.querySelectorAll('.announcement-card');
+                    
+                    cards.forEach(card => {
+                        if (filter === 'all' || card.dataset.category === filter) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>

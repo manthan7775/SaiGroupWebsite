@@ -1,0 +1,49 @@
+{
+  "announcements": [
+    {
+      "id": 1,
+      "title": "Admissions Open for Academic Year 2025-26",
+      "content": "Admissions are now open for B.Sc. Nursing, D.M.L.T., P.B.B.Sc. Nursing, and Physiotherapy programs. Limited seats available. Apply now!",
+      "date": "2025-11-14",
+      "category": "Admissions",
+      "priority": "high",
+      "active": true
+    },
+    {
+      "id": 2,
+      "title": "NEET Counseling Schedule Released",
+      "content": "NEET counseling for B.Sc. Nursing admissions will be held from November 20-25, 2025. Students are advised to carry all required documents.",
+      "date": "2025-11-13",
+      "category": "Important",
+      "priority": "high",
+      "active": true
+    },
+    {
+      "id": 3,
+      "title": "Campus Infrastructure Upgrade",
+      "content": "We are pleased to announce the completion of new laboratory facilities with state-of-the-art equipment for enhanced practical training.",
+      "date": "2025-11-10",
+      "category": "News",
+      "priority": "medium",
+      "active": true
+    },
+    {
+      "id": 4,
+      "title": "Cultural Fest 2025 - Save the Date",
+      "content": "Annual cultural fest 'MediCare 2025' will be held on December 15-16, 2025. Exciting competitions, performances, and prizes await!",
+      "date": "2025-11-08",
+      "category": "Events",
+      "priority": "medium",
+      "active": true
+    },
+    {
+      "id": 5,
+      "title": "Scholarship Applications Now Open",
+      "content": "Merit-based scholarships for eligible students. Apply before November 30, 2025. Visit the office for more details.",
+      "date": "2025-11-05",
+      "category": "Scholarships",
+      "priority": "medium",
+      "active": true
+    }
+  ]
+}

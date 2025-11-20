@@ -1,0 +1,21 @@
+<svg width="120" height="120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Circle -->
+  <circle cx="60" cy="60" r="58" fill="none" stroke="#8B2635" stroke-width="2"/>
+  
+  <!-- Inner Shield -->
+  <path d="M 30 35 L 60 25 L 90 35 L 90 70 Q 90 85 60 95 Q 30 85 30 70 Z" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+  
+  <!-- Shield Quadrants -->
+  <line x1="30" y1="60" x2="90" y2="60" stroke="#1e3a8a" stroke-width="1.5"/>
+  <line x1="60" y1="35" x2="60" y2="95" stroke="#1e3a8a" stroke-width="1.5"/>
+  
+  <!-- Medical Symbol (simplified) -->
+  <circle cx="45" cy="47" r="6" fill="#8B2635"/>
+  <circle cx="75" cy="47" r="6" fill="#8B2635"/>
+  <circle cx="45" cy="77" r="6" fill="#8B2635"/>
+  <circle cx="75" cy="77" r="6" fill="#8B2635"/>
+  
+  <!-- Text -->
+  <text x="60" y="15" font-family="Arial" font-size="8" fill="#1e3a8a" text-anchor="middle" font-weight="bold">SAI CARE GROUP</text>
+  <text x="60" y="112" font-family="Arial" font-size="7" fill="#8B2635" text-anchor="middle">Est. 2018</text>
+</svg>

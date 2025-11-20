@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sai Care Group of Institutes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="display: flex; align-items: center; text-decoration: none; color: inherit;">
+                        <img src="images/original-logo.png" alt="Sai Care Group Logo" class="logo-image">
+                        <div>
+                            <h1>Sai Care Group of Institutes</h1>
+                            <p class="logo-subtitle">शिवांजली शैक्षणिक व सामाजिक सेवा समिती संस्था</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="nav-menu">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="announcements.html">Announcements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <!-- Announcement Ticker -->
+        <div id="announcement-ticker" class="announcement-ticker">
+            <!-- Announcements will be loaded here by JavaScript -->
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero-main">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to Sai Care Group of Institutes</h1>
+                <p class="hero-subtitle">Excellence in Healthcare Education</p>
+                <p class="hero-description">Three Specialized Colleges | Professional Training | 100% Placement Support</p>
+                <div class="hero-buttons">
+                    <a href="courses.html" class="btn btn-primary">Explore Courses</a>
+                    <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Acres Campus</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="100">0</div>
+                        <div class="stat-label">Bed Hospital</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">Partner Hospitals</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="100">0</div>
+                        <div class="stat-label">% Placement Support</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Announcements & News Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>📢 Latest Announcements & News</h2>
+                    <p>Stay updated with important announcements, news, and upcoming events</p>
+                </div>
+                <div id="announcement-cards" class="announcements-grid" data-limit="6">
+                    <!-- Announcement cards will be loaded here by JavaScript -->
+                    <div class="loading-spinner">Loading announcements...</div>
+                </div>
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="announcements.html" class="btn btn-secondary">View All Announcements</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Our Institutes</h2>
+                    <p>Leading the way in healthcare education with world-class infrastructure and experienced faculty</p>
+                </div>
+                <div class="grid-2">
+                    <div class="card">
+                        <div class="card-content">
+                            <h3>Shivanjali Educational & Social Foundation</h3>
+                            <p>Sai Care Group of Institutes operates under the Shivanjali Educational & Social Foundation (शिवांजली शैक्षणिक व सामाजिक सेवा समिती संस्था), Nashik. We are a premier group of healthcare education institutions approved by the Government of Maharashtra, Maharashtra University of Health Sciences (MUHS) Nashik, and Maharashtra Nursing Council, Mumbai.</p>
+                            <p>Our group comprises three specialized colleges dedicated to excellence in healthcare education with modern infrastructure, experienced faculty, and comprehensive clinical training facilities.</p>
+                            <a href="about.html" class="btn btn-primary">Learn More About Us</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div style="padding: 2rem; background: linear-gradient(135deg, rgba(139, 21, 56, 0.05), rgba(30, 58, 138, 0.05)); border-radius: 10px;">
+                            <h4 style="color: var(--primary-color); margin-bottom: 1.5rem;">Our Institutes:</h4>
+                            <div style="display: grid; gap: 1rem;">
+                                <a href="nursing-college.html" style="text-decoration: none; color: inherit;">
+                                    <div style="padding: 1rem; background: white; border-radius: 8px; border-left: 4px solid var(--primary-color); cursor: pointer; transition: all 0.3s ease;">
+                                        <h5 style="margin: 0 0 0.5rem 0; color: var(--primary-color);">Sai Care College of Nursing</h5>
+                                        <p style="margin: 0; color: var(--text-light); font-size: 0.9rem;">B.Sc. Nursing & P.B.B.Sc. Nursing</p>
+                                    </div>
+                                </a>
+                                <a href="paramedical-institute.html" style="text-decoration: none; color: inherit;">
+                                    <div style="padding: 1rem; background: white; border-radius: 8px; border-left: 4px solid var(--secondary-color); cursor: pointer; transition: all 0.3s ease;">
+                                        <h5 style="margin: 0 0 0.5rem 0; color: var(--secondary-color);">Sai Care Paramedical Institute</h5>
+                                        <p style="margin: 0; color: var(--text-light); font-size: 0.9rem;">D.M.L.T. (Medical Laboratory Technology)</p>
+                                    </div>
+                                </a>
+                                <a href="physiotherapy-college.html" style="text-decoration: none; color: inherit;">
+                                    <div style="padding: 1rem; background: white; border-radius: 8px; border-left: 4px solid var(--accent-color); cursor: pointer; transition: all 0.3s ease;">
+                                        <h5 style="margin: 0 0 0.5rem 0; color: var(--accent-color);">Sai Care College of Physiotherapy</h5>
+                                        <p style="margin: 0; color: var(--text-light); font-size: 0.9rem;">B.P.Th. (Physiotherapy)</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Courses Section -->
+        <section class="section" style="background: white;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Programs</h2>
+                    <p>Choose from our wide range of healthcare courses designed to shape future healthcare professionals</p>
+                </div>
+                <div class="courses-container">
+                    <!-- B.Sc. Nursing -->
+                    <div class="course-card">
+                        <div class="course-icon" style="font-size: 3rem; margin-bottom: 1rem;">🎓</div>
+                        <h3>B.Sc. Nursing</h3>
+                        <p style="font-size: 0.875rem; color: var(--accent-color); margin: 0.5rem 0;">Sai Care College of Nursing</p>
+                        <div class="course-meta">
+                            <div class="meta-item">⏱️ 4 Years</div>
+                            <div class="meta-item">👥 40 Seats</div>
+                        </div>
+                        <p style="color: var(--text-light); margin-bottom: 1rem;">Comprehensive nursing program approved by MUHS and Indian Nursing Council. D.M.E.R. College Code: 9181</p>
+                        <ul style="list-style: none; padding: 0; margin-bottom: 1.5rem;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">✓ 12th Science (PCB) + NEET</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">✓ MUHS Nashik Approved</li>
+                            <li style="padding: 0.5rem 0;">✓ 100% Placement Support</li>
+                        </ul>
+                        <a href="courses.html" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                    </div>
+
+                    <!-- D.M.L.T. -->
+                    <div class="course-card">
+                        <div class="course-icon" style="font-size: 3rem; margin-bottom: 1rem;">🔬</div>
+                        <h3>D.M.L.T.</h3>
+                        <p style="font-size: 0.875rem; color: var(--accent-color); margin: 0.5rem 0;">Sai Care Paramedical Institute</p>
+                        <div class="course-meta">
+                            <div class="meta-item">⏱️ 18 Months</div>
+                            <div class="meta-item">👥 60 Seats</div>
+                        </div>
+                        <p style="color: var(--text-light); margin-bottom: 1rem;">Diploma in Medical Laboratory Technology certified by MSBTE, Mumbai</p>
+                        <ul style="list-style: none; padding: 0; margin-bottom: 1.5rem;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">✓ B.Sc. Degree Required</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">✓ MSBTE Approved</li>
+                            <li style="padding: 0.5rem 0;">✓ Government Job Opportunities</li>
+                        </ul>
+                        <a href="courses.html" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                    </div>
+
+                    <!-- P.B.B.Sc. Nursing -->
+                    <div class="course-card">
+                        <div class="course-icon" style="font-size: 3rem; margin-bottom: 1rem;">💉</div>
+                        <h3>P.B.B.Sc. Nursing</h3>
+                        <p style="font-size: 0.875rem; color: var(--accent-color); margin: 0.5rem 0;">Sai Care College of Nursing</p>
+                        <div class="course-meta">
+                            <div class="meta-item">⏱️ 2 Years</div>
+                            <div class="meta-item">👥 60 Seats</div>
+                        </div>
+                        <p style="color: var(--text-light); margin-bottom: 1rem;">Post-Basic Bachelor of Science in Nursing for career advancement</p>
+                        <ul style="list-style: none; padding: 0; margin-bottom: 1.5rem;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">✓ HSC + GNM Required</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">✓ Nursing Council Approved</li>
+                            <li style="padding: 0.5rem 0;">✓ Advanced Skills Training</li>
+                        </ul>
+                        <a href="courses.html" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                    </div>
+
+                    <!-- Physiotherapy -->
+                    <div class="course-card">
+                        <div class="course-icon" style="font-size: 3rem; margin-bottom: 1rem;">🏃</div>
+                        <h3>Physiotherapy (B.P.Th.)</h3>
+                        <p style="font-size: 0.875rem; color: var(--accent-color); margin: 0.5rem 0;">Sai Care College of Physiotherapy</p>
+                        <div class="course-meta">
+                            <div class="meta-item">⏱️ 4 Years</div>
+                            <div class="meta-item">👥 50 Seats</div>
+                        </div>
+                        <p style="color: var(--text-light); margin-bottom: 1rem;">Bachelor in Physiotherapy with comprehensive clinical exposure. D.M.E.R. Code: 6158/163112</p>
+                        <ul style="list-style: none; padding: 0; margin-bottom: 1.5rem;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">✓ 12th Science (PCB)</li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">✓ MUHS Approved</li>
+                            <li style="padding: 0.5rem 0;">✓ State-of-Art Labs</li>
+                        </ul>
+                        <a href="courses.html" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why Choose Sai Care Group of Institutes?</h2>
+                    <p>Discover what makes us the preferred choice for healthcare education</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🏫</div>
+                        <h3>15-Acre Campus</h3>
+                        <p>Beautiful and scenic educational campus with modern infrastructure, green spaces, and state-of-the-art facilities</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏥</div>
+                        <h3>100-Bed Hospital</h3>
+                        <p>Institute's own fully equipped hospital for comprehensive hands-on clinical training and practical exposure</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👨‍🏫</div>
+                        <h3>Expert Faculty</h3>
+                        <p>Experienced and well-trained teaching faculty dedicated to quality education and student success</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏨</div>
+                        <h3>Hostel Facilities</h3>
+                        <p>Spacious hostel accommodation with mess and canteen services for comfortable student living</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Modern Labs & Library</h3>
+                        <p>Well-equipped classrooms, state-of-the-art laboratories, and comprehensive library facilities</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💼</div>
+                        <h3>100% Placement</h3>
+                        <p>Job opportunities in government, semi-government, and private healthcare institutions across India</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Start Your Healthcare Career?</h2>
+                <p>Join Sai Care Group of Institutes and become a part of excellence in healthcare education</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                    <a href="contact.html" class="btn btn-primary btn-lg">Apply Now</a>
+                    <a href="courses.html" class="btn btn-secondary btn-lg">View All Courses</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sai Care Group of Institutes</h3>
+                    <p>Excellence in Healthcare Education</p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">Under Shivanjali Educational & Social Foundation</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="announcements.html">Announcements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><strong>Phone:</strong> 0253-2629555</p>
+                    <p><strong>Mobile:</strong> 9370724488, 8600444888</p>
+                    <p><strong>Location:</strong> Manori, Nashik, Maharashtra</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sai Care Group of Institutes. All rights reserved.</p>
+                <a href="admin-announcements.html" class="admin-link" title="Admin Login">
+                    🔐 Admin
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/announcements.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
